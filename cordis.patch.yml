@@ -1,0 +1,9 @@
+# dsh bundle patch: inserts this plugin into a profile's layer stack.
+# Optional row config (add under this row as `config:`):
+#   refreshMinutes: 30          # background refresh interval
+#   yuketangBaseUrl: https://www.yuketang.cn
+#   educoderLogin / educoderPassword: 可选，填了会在无会话时自动登录头歌
+#   disabled: [chaoxing]        # 临时停用某个平台
+- insert:
+    - id: deadlines
+      name: 'dsh-deadlines'

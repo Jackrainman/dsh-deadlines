@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Deadlines",
+    "description": "A full page in the left sidebar that puts every assignment from Chaoxing, Yuketang, Zhihuishu (AI courses) and Educoder on one timeline sorted by due date, with open/done/unknown status and a link straight to the submission page. Each platform signs in on its own (Educoder uses an account), sessions stay on this machine, and the page refreshes every 30 minutes or on demand. It also filters by open/done and lets you add manual tasks."
+  }
+}
