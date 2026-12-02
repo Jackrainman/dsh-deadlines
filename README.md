@@ -62,6 +62,10 @@ node tools/verify-live.mjs           # 需要先登录过
 
 插件会处理平台 Cookie 和可选的滴答口令，详见 [SECURITY.md](SECURITY.md)。这些数据只存在本机 `~/.dsh/storages/dsh-deadlines/`，不属于仓库。
 
+## 贡献
+
+开发、测试和脱敏约定见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
 ## 已知限制
 
 见 [docs/DETAIL.md](docs/DETAIL.md)。
