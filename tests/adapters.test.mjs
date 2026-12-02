@@ -228,7 +228,7 @@ const zhihuishuResult = await zhihuishu.fetchAll({ cookies: {}, now: NOW })
 check('zhihuishu: keeps unfinished task', zhihuishuResult.assignments.some((item) => item.title === '章节作业 B'))
 check('zhihuishu: maps finished task', zhihuishuResult.assignments.find((item) => item.title === '期末试卷')?.status === 'submitted')
 const chapterTask = zhihuishuResult.assignments.find((item) => item.title === '章节作业 B')
-check('zhihuishu: deadline parsed as local time', chapterTask?.deadline?.startsWith('2026-12-01T04:00'), chapterTask?.deadline)
+check('zhihuishu: deadline parsed as Beijing time', chapterTask?.deadline?.startsWith('2026-12-01T04:00'), chapterTask?.deadline)
 
 /* --------------------------------------------------------------- educoder */
 
